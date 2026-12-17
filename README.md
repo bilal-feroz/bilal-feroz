@@ -57,7 +57,7 @@ APIs, internal tools, dashboards, monitoring systems, automated testing, and pro
 
 ## <img src="assets/moon/phase-05.png" height="24" align="absmiddle" alt=""> Technology
 
-### AI & backend
+### AI & backend.
 
 <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,postgres,sqlite,pytorch" alt="Python, FastAPI, Node.js, PostgreSQL, SQLite, and PyTorch" height="42" />
 

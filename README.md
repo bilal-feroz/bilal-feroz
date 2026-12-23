@@ -181,14 +181,6 @@ Instead of only learning more information, it can also **unlearn invalidated kno
 
 ---
 
-## [Air Canvas](https://github.com/bilal-feroz/Air-Canvas)
-
-A webcam-controlled spatial canvas with gesture input, editable vector strokes, and depth-aware interaction for hands-free drawing.
-
-`Python` `MediaPipe` `OpenCV`
-
----
-
 ## [Digital Twin Manual](https://github.com/bilal-feroz/digital-twin-manual)
 
 A touch-focused industrial HMI for controlling a simulated robotic arm and conveyor system with live position, movement, direction, and machine-state feedback.
